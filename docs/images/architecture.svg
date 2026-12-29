@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 430" width="1160" height="430" role="img" aria-label="Token Pulse Cross-Device Architecture">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#171614"/>
+      <stop offset="100%" stop-color="#1E1C19"/>
+    </linearGradient>
+    <radialGradient id="warmGlow" cx="50%" cy="22%" r="55%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="arrowWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#EE8964" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="arrowMint" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#52BE85" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#60D192" stop-opacity="0.95"/>
+    </linearGradient>
+    <marker id="headWarm" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#EE8964"/>
+    </marker>
+    <marker id="headMint" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M1,1 L7,4 L1,7 Z" fill="#60D192"/>
+    </marker>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Text", "Segoe UI", sans-serif; }
+      .mono { font-family: "SF Mono", "JetBrains Mono", ui-monospace, Menlo, Consolas, monospace; }
+      .title { fill: #F4F1EA; font-size: 14.5px; font-weight: 650; letter-spacing: -0.01em; }
+      .sub { fill: #A8A398; font-size: 11px; font-weight: 500; }
+      .micro { fill: #8B857B; font-size: 10px; font-weight: 500; }
+      .tag { fill: #F4F1EA; font-size: 11px; font-weight: 600; }
+      .code { fill: #D5D0C5; font-size: 9.5px; }
+      .pillText { font-size: 10px; font-weight: 600; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1158" height="428" rx="18" fill="url(#bgGrad)" stroke="#302E29" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1158" height="428" rx="18" fill="url(#warmGlow)"/>
+
+  <!-- Header Strip -->
+  <text x="32" y="38" class="sans" fill="#F4F1EA" font-size="14" font-weight="650" letter-spacing="0.02em">TOKEN PULSE · ARCHITECTURE</text>
+  <text x="32" y="56" class="sans micro">Local-first streaming parser · Zero-conflict per-device GitHub sync · Native Antigravity MCP App</text>
+  <rect x="900" y="24" width="228" height="24" rx="12" fill="#262420" stroke="#36332D"/>
+  <circle cx="916" cy="36" r="3.5" fill="#52BE85"/>
+  <text x="927" y="40" class="mono" fill="#B8B3A8" font-size="10">ZERO CHAT CONTENT UPLOADED</text>
+
+  <!-- ==================== COLUMN 1: LOCAL MACHINES (x=32, w=336) ==================== -->
+  <!-- macOS Card -->
+  <rect x="32" y="84" width="336" height="146" rx="13" fill="#201F1C" stroke="#32302B" stroke-width="1.2"/>
+  <rect x="46" y="98" width="24" height="24" rx="6" fill="rgba(224,130,98,0.14)"/>
+  <rect x="52" y="104" width="5" height="5" rx="1" fill="#E08262" opacity="0.5"/>
+  <rect x="59" y="104" width="5" height="5" rx="1" fill="#E08262"/>
+  <rect x="52" y="111" width="5" height="5" rx="1" fill="#E08262"/>
+  <rect x="59" y="111" width="5" height="5" rx="1" fill="#E08262" opacity="0.7"/>
+  <text x="80" y="114" class="sans title">macOS</text>
+  <rect x="260" y="100" width="94" height="20" rx="10" fill="rgba(224,130,98,0.13)"/>
+  <text x="307" y="113.5" text-anchor="middle" class="sans pillText" fill="#EE8964">All Accounts</text>
+
+  <rect x="46" y="134" width="308" height="38" rx="8" fill="#292723" stroke="#35322C"/>
+  <circle cx="60" cy="153" r="4" fill="#D97757"/>
+  <text x="72" y="149" class="sans tag">Antigravity</text>
+  <text x="72" y="164" class="mono code">~/.gemini/antigravity/brain/*/transcript.jsonl</text>
+
+  <rect x="46" y="180" width="308" height="38" rx="8" fill="#292723" stroke="#35322C"/>
+  <circle cx="60" cy="199" r="4" fill="#628EE0"/>
+  <text x="72" y="195" class="sans tag">Codex</text>
+  <text x="72" y="210" class="mono code">~/.codex/sessions &amp; archived/*.jsonl(.zst)</text>
+
+  <!-- Windows Card -->
+  <rect x="32" y="250" width="336" height="146" rx="13" fill="#201F1C" stroke="#32302B" stroke-width="1.2"/>
+  <rect x="46" y="264" width="24" height="24" rx="6" fill="rgba(98,142,224,0.16)"/>
+  <rect x="52" y="270" width="5" height="5" rx="1" fill="#7A94EC"/>
+  <rect x="59" y="270" width="5" height="5" rx="1" fill="#7A94EC" opacity="0.7"/>
+  <rect x="52" y="277" width="5" height="5" rx="1" fill="#7A94EC" opacity="0.5"/>
+  <rect x="59" y="277" width="5" height="5" rx="1" fill="#7A94EC"/>
+  <text x="80" y="280" class="sans title">Windows</text>
+  <rect x="260" y="266" width="94" height="20" rx="10" fill="rgba(98,142,224,0.16)"/>
+  <text x="307" y="279.5" text-anchor="middle" class="sans pillText" fill="#8EA7F5">All Accounts</text>
+
+  <rect x="46" y="300" width="308" height="38" rx="8" fill="#292723" stroke="#35322C"/>
+  <circle cx="60" cy="319" r="4" fill="#D97757"/>
+  <text x="72" y="315" class="sans tag">Antigravity</text>
+  <text x="72" y="330" class="mono code">%USERPROFILE%\.gemini\antigravity\brain</text>
+
+  <rect x="46" y="346" width="308" height="38" rx="8" fill="#292723" stroke="#35322C"/>
+  <circle cx="60" cy="365" r="4" fill="#628EE0"/>
+  <text x="72" y="361" class="sans tag">Codex</text>
+  <text x="72" y="376" class="mono code">%USERPROFILE%\.codex\*.jsonl &amp; *.zst</text>
+
+  <!-- ==================== CONNECTORS COL 1 -> COL 2 ==================== -->
+  <path d="M368,157 C402,157 402,218 438,218" fill="none" stroke="url(#arrowWarm)" stroke-width="2" marker-end="url(#headWarm)"/>
+  <path d="M368,323 C402,323 402,262 438,262" fill="none" stroke="url(#arrowWarm)" stroke-width="2" marker-end="url(#headWarm)"/>
+  <rect x="375" y="229" width="58" height="22" rx="11" fill="#262420" stroke="#3A362E"/>
+  <text x="404" y="243.5" text-anchor="middle" class="mono" fill="#EE8964" font-size="9.5">HTTPS</text>
+
+  <!-- ==================== COLUMN 2: PRIVATE GITHUB SYNC (x=444, w=320) ==================== -->
+  <rect x="444" y="104" width="320" height="270" rx="15" fill="#201F1C" stroke="#423A32" stroke-width="1.4"/>
+  <rect x="460" y="120" width="288" height="30" rx="8" fill="rgba(224,130,98,0.12)" stroke="rgba(224,130,98,0.28)"/>
+  <text x="604" y="139" text-anchor="middle" class="sans" fill="#EE8964" font-size="12.5" font-weight="650">Private GitHub Sync Repo</text>
+
+  <text x="604" y="170" text-anchor="middle" class="sans sub">Per-device monthly JSON shards · zero conflicts</text>
+
+  <!-- Tree block -->
+  <rect x="460" y="182" width="288" height="114" rx="9" fill="#171614" stroke="#2F2D28"/>
+  <text x="474" y="203" class="mono" fill="#A8A398" font-size="10.5">data/</text>
+  <text x="474" y="222" class="mono" fill="#EE8964" font-size="10.5">  ├─ mac-pro-a120/</text>
+  <text x="474" y="239" class="mono" fill="#D5D0C5" font-size="10">  │   ├─ meta.json  ·  2026-12.json</text>
+  <text x="474" y="260" class="mono" fill="#8EA7F5" font-size="10.5">  └─ win-desk-e4b9/</text>
+  <text x="474" y="277" class="mono" fill="#D5D0C5" font-size="10">      ├─ meta.json  ·  2026-12.json</text>
+
+  <!-- Auth & Privacy Pills (each 138px wide with generous right margin) -->
+  <rect x="460" y="308" width="138" height="48" rx="8" fill="#292723" stroke="#35322C"/>
+  <text x="472" y="327" class="sans tag">Auth Modes</text>
+  <text x="472" y="344" class="mono micro">gh CLI · Fine PAT</text>
+
+  <rect x="610" y="308" width="138" height="48" rx="8" fill="#292723" stroke="#35322C"/>
+  <text x="622" y="327" class="sans tag">Monotonic Merge</text>
+  <text x="622" y="344" class="mono micro">Survives log wipes</text>
+
+  <!-- ==================== CONNECTOR COL 2 -> COL 3 ==================== -->
+  <path d="M764,239 L828,239" fill="none" stroke="url(#arrowMint)" stroke-width="2" marker-end="url(#headMint)"/>
+  <rect x="772" y="211" width="48" height="19" rx="9" fill="#262420" stroke="#35322C"/>
+  <text x="796" y="223.5" text-anchor="middle" class="mono" fill="#60D192" font-size="9">SHA</text>
+
+  <!-- ==================== COLUMN 3: NATIVE ANTIGRAVITY MCP APP (x=836, w=292) ==================== -->
+  <rect x="836" y="84" width="292" height="312" rx="15" fill="#201F1C" stroke="#343A34" stroke-width="1.4"/>
+  <rect x="852" y="100" width="260" height="30" rx="8" fill="rgba(82,190,133,0.13)" stroke="rgba(82,190,133,0.3)"/>
+  <text x="982" y="119" text-anchor="middle" class="sans" fill="#60D192" font-size="12.5" font-weight="650">Antigravity Native MCP App</text>
+
+  <!-- Mini Heatmap Decoration inside Column 3 -->
+  <rect x="852" y="142" width="260" height="64" rx="9" fill="#171614" stroke="#2F2D28"/>
+  <text x="864" y="160" class="sans micro">52-WEEK ACTIVITY HEATMAP</text>
+  <g transform="translate(864, 170)">
+    <rect x="0" y="0" width="10" height="10" rx="2.5" fill="#282723"/>
+    <rect x="14" y="0" width="10" height="10" rx="2.5" fill="#4F3023"/>
+    <rect x="28" y="0" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="42" y="0" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="56" y="0" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="70" y="0" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="84" y="0" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="98" y="0" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="112" y="0" width="10" height="10" rx="2.5" fill="#4F3023"/>
+    <rect x="126" y="0" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="140" y="0" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="154" y="0" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="168" y="0" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="182" y="0" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="196" y="0" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="210" y="0" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="224" y="0" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+
+    <rect x="0" y="14" width="10" height="10" rx="2.5" fill="#4F3023"/>
+    <rect x="14" y="14" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="28" y="14" width="10" height="10" rx="2.5" fill="#282723"/>
+    <rect x="42" y="14" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="56" y="14" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="70" y="14" width="10" height="10" rx="2.5" fill="#4F3023"/>
+    <rect x="84" y="14" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="98" y="14" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="112" y="14" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="126" y="14" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="140" y="14" width="10" height="10" rx="2.5" fill="#82452F"/>
+    <rect x="154" y="14" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="168" y="14" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="182" y="14" width="10" height="10" rx="2.5" fill="#4F3023"/>
+    <rect x="196" y="14" width="10" height="10" rx="2.5" fill="#EE8964"/>
+    <rect x="210" y="14" width="10" height="10" rx="2.5" fill="#BC5E3C"/>
+    <rect x="224" y="14" width="10" height="10" rx="2.5" fill="#82452F"/>
+  </g>
+
+  <!-- Feature list rows -->
+  <rect x="852" y="218" width="260" height="35" rx="8" fill="#292723" stroke="#35322C"/>
+  <text x="866" y="239.5" class="sans tag">Sidebar &amp; Side Pane Entrypoints</text>
+
+  <rect x="852" y="261" width="260" height="35" rx="8" fill="#292723" stroke="#35322C"/>
+  <text x="866" y="282.5" class="sans tag">Daily Trends · Models · 24h Rhythm</text>
+
+  <rect x="852" y="304" width="260" height="35" rx="8" fill="#292723" stroke="#35322C"/>
+  <text x="866" y="325.5" class="sans tag">2× Retina PNG Share Card Export</text>
+
+  <rect x="852" y="347" width="260" height="35" rx="8" fill="#292723" stroke="#35322C"/>
+  <text x="866" y="368.5" class="sans tag">EN · 简中 · 繁中 · 日本語 · 한국어</text>
+</svg>

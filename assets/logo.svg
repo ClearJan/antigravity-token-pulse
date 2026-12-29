@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <defs>
+    <linearGradient id="tp-peak" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E68A68"/>
+      <stop offset="100%" stop-color="#C45A36"/>
+    </linearGradient>
+    <linearGradient id="tp-mid" x1="16" y1="16" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEA98E"/>
+      <stop offset="100%" stop-color="#D97757"/>
+    </linearGradient>
+  </defs>
+  <!-- 3x3 warm editorial contribution matrix with ~13% safe margin -->
+  <rect x="18" y="18" width="26" height="26" rx="7" fill="#D97757" fill-opacity="0.22"/>
+  <rect x="51" y="18" width="26" height="26" rx="7" fill="#D97757" fill-opacity="0.48"/>
+  <rect x="84" y="18" width="26" height="26" rx="7" fill="url(#tp-mid)"/>
+
+  <rect x="18" y="51" width="26" height="26" rx="7" fill="#D97757" fill-opacity="0.48"/>
+  <rect x="51" y="51" width="26" height="26" rx="7" fill="url(#tp-peak)"/>
+  <rect x="84" y="51" width="26" height="26" rx="7" fill="#D97757" fill-opacity="0.72"/>
+
+  <rect x="18" y="84" width="26" height="26" rx="7" fill="#D97757" fill-opacity="0.22"/>
+  <rect x="51" y="84" width="26" height="26" rx="7" fill="#D97757" fill-opacity="0.72"/>
+  <rect x="84" y="84" width="26" height="26" rx="7" fill="url(#tp-peak)"/>
+</svg>

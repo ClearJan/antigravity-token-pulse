@@ -1,0 +1,18 @@
+{
+  "name": "token-pulse",
+  "displayName": "Token Pulse",
+  "version": "2.1.1",
+  "description": "Unified personal AI token usage analytics, GitHub-style activity heatmap, and Retina share cards combining Antigravity + Codex across all accounts and devices (macOS & Windows) via private GitHub sync.",
+  "author": {
+    "name": "ClearJan",
+    "url": "https://github.com/ClearJan"
+  },
+  "homepage": "https://github.com/ClearJan/antigravity-token-pulse",
+  "repository": "https://github.com/ClearJan/antigravity-token-pulse",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Show my Antigravity token usage heatmap and stats",
+    "Summarize my token usage for the last 7 days by model",
+    "Check my GitHub cross-device token sync status"
+  ]
+}
