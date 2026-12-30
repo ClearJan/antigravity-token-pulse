@@ -110,6 +110,23 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
 
 安装完成后，刷新插件列表或重启一次 Antigravity，就能在左侧边栏或右侧栏 `+` 菜单看到 **Token Pulse**；也可以直接在对话里问：「帮我看看近 30 天的 Token 消耗」。
 
+<details>
+<summary><strong>或者让 Antigravity 一键帮你自动安装并配好同步（Mac / Windows 通用提示词）</strong></summary>
+
+把下面这段提示词分别复制发给你的 Mac 和 Windows 反重力即可：
+
+```text
+请帮我在当前电脑安装并配置开源的 Token Pulse 插件（Antigravity + Codex 统一 Token 统计与热力图），并打通跨设备同步：
+1. 检查 node -v（需要 18+，扫描 Codex .jsonl.zst 历史归档建议 24+）和 git。
+2. 克隆（或 git pull）https://github.com/ClearJan/antigravity-token-pulse.git 到 ~/antigravity-token-pulse（macOS）或 %USERPROFILE%\antigravity-token-pulse（Windows），仓库内已包含预编译 dist/，不需要 npm install。
+3. 按系统运行 ./scripts/install-mac.sh 或 powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1，不要动已有 plugin_data 数据目录。
+4. 刷新 token-pulse_token-pulse MCP 服务初始化 config.json。
+5. 如果本机 gh CLI 已登录，帮我新建（或复用已有的）私有仓库 <我的GitHub用户名>/token-pulse-sync，将 config.json 设为 authMode: "gh-cli" 并保留原 deviceId/deviceName，再次刷新并等待 15 秒验证同步；若未登录 gh，不要让我把 Token 发在聊天里，先验证单机统计生效并告知我在面板「设置」里配置。
+6. 调用 get_usage_summary(range="all") 验证并汇报安装与同步状态。
+```
+
+</details>
+
 ### 后续升级
 
 ```bash
@@ -120,7 +137,7 @@ git pull origin main
 powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
 ```
 
-你的同步配置和历史账本独立存放在插件数据目录（`~/.gemini/antigravity/plugin_data/token-pulse/`），升级覆盖插件文件不会影响已有数据。
+你的同步配置和历史账本独立存放在插件数据目录（macOS：`~/.gemini/antigravity/plugin_data/token-pulse/`，Windows：`%USERPROFILE%\.gemini\antigravity\plugin_data\token-pulse\`），升级覆盖插件文件不会影响已有数据。
 
 ---
 
@@ -149,12 +166,12 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
 
 ## 本地扫描路径
 
-| 工具 | macOS | Windows |
-| --- | --- | --- |
-| Antigravity | `~/.gemini/antigravity/brain/*/transcript.jsonl` | `%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
-| Codex | `~/.codex/sessions` 与 `~/.codex/archived_sessions`（`.jsonl` / `.jsonl.zst`） | `%USERPROFILE%\.codex\sessions` 与 `archived_sessions`（`.jsonl` / `.jsonl.zst`） |
+| 工具 | 本地扫描目录 |
+| --- | --- |
+| **Antigravity** | **macOS**：`~/.gemini/antigravity/brain/*/transcript.jsonl`<br>**Windows**：`%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
+| **Codex** | **macOS**：`~/.codex/sessions` 与 `~/.codex/archived_sessions`（`.jsonl` / `.jsonl.zst`）<br>**Windows**：`%USERPROFILE%\.codex\sessions` 与 `archived_sessions`（`.jsonl` / `.jsonl.zst`） |
 
-支持自动识别 `CODEX_HOME` 和 `ANTIGRAVITY_APP_DATA_DIR` 环境变量，也可在设置里添加自定义目录。
+同一系统用户下无论切换多少个 Antigravity 或 Codex 账号，都会写入上述目录并自动合并统计；如果通过自定义 `CODEX_HOME` 隔离了多个 Codex 账号目录，或使用 WSL2 / 其他 Antigravity 配置目录，直接在 **设置 → 附加扫描目录** 里按行填入即可。
 
 ---
 

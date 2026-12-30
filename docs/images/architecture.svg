@@ -8,11 +8,11 @@
       <stop offset="0%" stop-color="#D97757" stop-opacity="0.11"/>
       <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="arrowWarm" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="arrowWarm" gradientUnits="userSpaceOnUse" x1="368" y1="240" x2="438" y2="240">
       <stop offset="0%" stop-color="#D97757" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#EE8964" stop-opacity="0.95"/>
     </linearGradient>
-    <linearGradient id="arrowMint" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="arrowMint" gradientUnits="userSpaceOnUse" x1="764" y1="239" x2="828" y2="239">
       <stop offset="0%" stop-color="#52BE85" stop-opacity="0.45"/>
       <stop offset="100%" stop-color="#60D192" stop-opacity="0.95"/>
     </linearGradient>
@@ -41,9 +41,9 @@
   <!-- Header Strip -->
   <text x="32" y="38" class="sans" fill="#F4F1EA" font-size="14" font-weight="650" letter-spacing="0.02em">TOKEN PULSE · ARCHITECTURE</text>
   <text x="32" y="56" class="sans micro">Local-first streaming parser · Zero-conflict per-device GitHub sync · Native Antigravity MCP App</text>
-  <rect x="900" y="24" width="228" height="24" rx="12" fill="#262420" stroke="#36332D"/>
-  <circle cx="916" cy="36" r="3.5" fill="#52BE85"/>
-  <text x="927" y="40" class="mono" fill="#B8B3A8" font-size="10">ZERO CHAT CONTENT UPLOADED</text>
+  <rect x="926" y="24" width="202" height="24" rx="12" fill="#262420" stroke="#36332D"/>
+  <circle cx="942" cy="36" r="3.5" fill="#52BE85"/>
+  <text x="953" y="40" class="mono" fill="#B8B3A8" font-size="10">ZERO CHAT CONTENT UPLOADED</text>
 
   <!-- ==================== COLUMN 1: LOCAL MACHINES (x=32, w=336) ==================== -->
   <!-- macOS Card -->
@@ -101,15 +101,20 @@
 
   <text x="604" y="170" text-anchor="middle" class="sans sub">Per-device monthly JSON shards · zero conflicts</text>
 
-  <!-- Tree block -->
+  <!-- Tree block (explicit x coordinates so SVG never collapses leading indentation) -->
   <rect x="460" y="182" width="288" height="114" rx="9" fill="#171614" stroke="#2F2D28"/>
-  <text x="474" y="203" class="mono" fill="#A8A398" font-size="10.5">data/</text>
-  <text x="474" y="222" class="mono" fill="#EE8964" font-size="10.5">  ├─ mac-pro-a120/</text>
-  <text x="474" y="239" class="mono" fill="#D5D0C5" font-size="10">  │   ├─ meta.json  ·  2026-12.json</text>
-  <text x="474" y="260" class="mono" fill="#8EA7F5" font-size="10.5">  └─ win-desk-e4b9/</text>
-  <text x="474" y="277" class="mono" fill="#D5D0C5" font-size="10">      ├─ meta.json  ·  2026-12.json</text>
+  <text x="476" y="203" class="mono" fill="#A8A398" font-size="10.5">data/</text>
+  <text x="488" y="222" class="mono" fill="#5A554C" font-size="10.5">├─</text>
+  <text x="506" y="222" class="mono" fill="#EE8964" font-size="10.5">mac-pro-a120/</text>
+  <text x="488" y="239" class="mono" fill="#5A554C" font-size="10">│</text>
+  <text x="506" y="239" class="mono" fill="#5A554C" font-size="10">└─</text>
+  <text x="524" y="239" class="mono" fill="#D5D0C5" font-size="10">meta.json · 2026-12.json</text>
+  <text x="488" y="260" class="mono" fill="#5A554C" font-size="10.5">└─</text>
+  <text x="506" y="260" class="mono" fill="#8EA7F5" font-size="10.5">win-desk-e4b9/</text>
+  <text x="506" y="277" class="mono" fill="#5A554C" font-size="10">└─</text>
+  <text x="524" y="277" class="mono" fill="#D5D0C5" font-size="10">meta.json · 2026-12.json</text>
 
-  <!-- Auth & Privacy Pills (each 138px wide with generous right margin) -->
+  <!-- Auth & Privacy Pills -->
   <rect x="460" y="308" width="138" height="48" rx="8" fill="#292723" stroke="#35322C"/>
   <text x="472" y="327" class="sans tag">Auth Modes</text>
   <text x="472" y="344" class="mono micro">gh CLI · Fine PAT</text>
@@ -119,7 +124,7 @@
   <text x="622" y="344" class="mono micro">Survives log wipes</text>
 
   <!-- ==================== CONNECTOR COL 2 -> COL 3 ==================== -->
-  <path d="M764,239 L828,239" fill="none" stroke="url(#arrowMint)" stroke-width="2" marker-end="url(#headMint)"/>
+  <line x1="764" y1="239" x2="828" y2="239" stroke="url(#arrowMint)" stroke-width="2" marker-end="url(#headMint)"/>
   <rect x="772" y="211" width="48" height="19" rx="9" fill="#262420" stroke="#35322C"/>
   <text x="796" y="223.5" text-anchor="middle" class="mono" fill="#60D192" font-size="9">SHA</text>
 

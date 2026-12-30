@@ -110,6 +110,23 @@ Installs to `%USERPROFILE%\.gemini\config\plugins\token-pulse\`. The Windows ins
 
 After installing on either OS, refresh plugins or restart Antigravity, then open **Token Pulse** from the left sidebar or the side pane `+` menu. You can also ask the assistant directly (for example: *"Show my token usage for the last 30 days"*).
 
+<details>
+<summary><strong>Or let Antigravity install &amp; configure sync for you (one prompt for macOS &amp; Windows)</strong></summary>
+
+Paste this prompt into Antigravity on your Mac, and again on your Windows machine:
+
+```text
+Install and configure the open-source Token Pulse plugin on this machine:
+1. Check Node.js (18+ required; 24+ recommended for Codex .jsonl.zst archives) and git.
+2. Clone (or git pull) https://github.com/ClearJan/antigravity-token-pulse.git into ~/antigravity-token-pulse (macOS) or %USERPROFILE%\antigravity-token-pulse (Windows). Prebuilt dist/ files are included — no npm install needed.
+3. Run ./scripts/install-mac.sh (macOS) or powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1 (Windows), keeping any existing plugin_data untouched.
+4. Refresh the token-pulse_token-pulse MCP server to initialize config.json.
+5. If GitHub CLI (gh) is logged in, create (or reuse) a PRIVATE repo <my-github-username>/token-pulse-sync, configure config.json sync with authMode "gh-cli" (preserving my existing deviceId/deviceName), refresh token-pulse_token-pulse again, and wait 15s for initial sync. If gh is not logged in, do not ask for a PAT in chat — just verify local stats and tell me how to enable sync in Settings.
+6. Run get_usage_summary(range="all") and report the install status, sync status, and totals.
+```
+
+</details>
+
 ### Upgrading
 
 ```bash
@@ -120,7 +137,7 @@ git pull origin main
 powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
 ```
 
-Your sync settings and historical ledger live outside the plugin install folder (`~/.gemini/antigravity/plugin_data/token-pulse/`), so upgrading never erases your data.
+Your sync settings and historical ledger live outside the plugin install folder (`~/.gemini/antigravity/plugin_data/token-pulse/` on macOS, `%USERPROFILE%\.gemini\antigravity\plugin_data\token-pulse\` on Windows), so upgrading never erases your data.
 
 ---
 
@@ -149,12 +166,12 @@ If you already use [GitHub CLI](https://cli.github.com/) (`gh auth login`), sele
 
 ## Data Paths Scanned Locally
 
-| Source | macOS | Windows |
-| --- | --- | --- |
-| Antigravity | `~/.gemini/antigravity/brain/*/transcript.jsonl` | `%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
-| Codex | `~/.codex/sessions` & `~/.codex/archived_sessions` (`.jsonl`, `.jsonl.zst`) | `%USERPROFILE%\.codex\sessions` & `archived_sessions` (`.jsonl`, `.jsonl.zst`) |
+| Source | Local Paths |
+| --- | --- |
+| **Antigravity** | **macOS**: `~/.gemini/antigravity/brain/*/transcript.jsonl`<br>**Windows**: `%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
+| **Codex** | **macOS**: `~/.codex/sessions` & `~/.codex/archived_sessions` (`.jsonl`, `.jsonl.zst`)<br>**Windows**: `%USERPROFILE%\.codex\sessions` & `archived_sessions` (`.jsonl`, `.jsonl.zst`) |
 
-Additional custom paths (Antigravity IDE/CLI profiles, WSL2 directories, or relocated `CODEX_HOME`) can be configured in Settings or via `CODEX_HOME` / `ANTIGRAVITY_APP_DATA_DIR`.
+Multiple Antigravity or Codex accounts under the same OS user share these directories and are aggregated automatically. If you isolate separate Codex accounts with custom `CODEX_HOME` directories, run Codex in WSL2, or use additional Antigravity profiles, add those paths under **Settings → Extra Scan Directories**.
 
 ---
 

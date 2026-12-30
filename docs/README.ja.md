@@ -130,7 +130,16 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
    - **GitHub CLI (`gh`) モード（推奨・トークン保存なし）**：`gh auth login` 済みであれば OS キーチェーンから直接認証でき、`config.json` にトークンを書き出しません。
    - **Fine-grained PAT**：対象リポジトリのみに対し `Contents: Read and write` を付与した Fine-grained Token を発行し、両端末へ入力して **保存して今すぐ同期** をクリックします。
 
-> **Windows WSL2 で Codex をお使いの場合**：**設定 → 追加スキャンディレクトリ** に `\\wsl$\<Distro>\home\<user>\.codex\sessions` を追加してください。
+> **Windows WSL2・複数 `CODEX_HOME` を利用する場合**：**設定 → 追加スキャンディレクトリ** に `\\wsl$\<Distro>\home\<user>\.codex\sessions` や別の Codex セッションパスを追加できます。
+
+---
+
+## ローカルスキャン対象パス
+
+| ツール | スキャン対象ディレクトリ |
+| --- | --- |
+| **Antigravity** | **macOS**: `~/.gemini/antigravity/brain/*/transcript.jsonl`<br>**Windows**: `%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
+| **Codex** | **macOS**: `~/.codex/sessions` & `~/.codex/archived_sessions` (`.jsonl`, `.jsonl.zst`)<br>**Windows**: `%USERPROFILE%\.codex\sessions` & `archived_sessions` (`.jsonl`, `.jsonl.zst`) |
 
 ---
 

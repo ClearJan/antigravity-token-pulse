@@ -130,7 +130,16 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
    - **GitHub CLI (`gh`) 모드(권장 · 토큰 미저장)**: `gh auth login`이 되어 있으면 OS 키체인 세션을 바로 사용해 `config.json`에 토큰을 저장하지 않습니다.
    - **Fine-grained PAT**: 해당 저장소에만 `Contents: Read and write` 권한을 부여한 Fine-grained Token을 발급해 양쪽 기기에 입력 후 **저장 후 지금 동기화**를 누릅니다.
 
-> **Windows WSL2에서 Codex 사용 시**: **설정 → 추가 스캔 경로**에 `\\wsl$\<배포판>\home\<사용자>\.codex\sessions`를 추가하세요.
+> **Windows WSL2 또는 다중 `CODEX_HOME` 사용 시**: **설정 → 추가 스캔 경로**에 `\\wsl$\<배포판>\home\<사용자>\.codex\sessions` 또는 별도 Codex 세션 경로를 추가할 수 있습니다.
+
+---
+
+## 로컬 스캔 경로
+
+| 도구 | 로컬 경로 |
+| --- | --- |
+| **Antigravity** | **macOS**: `~/.gemini/antigravity/brain/*/transcript.jsonl`<br>**Windows**: `%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
+| **Codex** | **macOS**: `~/.codex/sessions` & `~/.codex/archived_sessions` (`.jsonl`, `.jsonl.zst`)<br>**Windows**: `%USERPROFILE%\.codex\sessions` & `archived_sessions` (`.jsonl`, `.jsonl.zst`) |
 
 ---
 

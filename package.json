@@ -3,7 +3,13 @@
   "version": "2.1.1",
   "private": true,
   "type": "module",
-  "description": "Antigravity native MCP App plugin for unified cross-device token usage analytics and activity heatmaps.",
+  "license": "MIT",
+  "description": "Native Google Antigravity plugin (MCP App) for unified Antigravity + Codex token usage analytics, heatmaps, and cross-device private GitHub sync.",
+  "homepage": "https://github.com/ClearJan/antigravity-token-pulse",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ClearJan/antigravity-token-pulse.git"
+  },
   "scripts": {
     "build:ui": "vite build",
     "build:server": "esbuild src/server/index.ts --bundle --minify --platform=node --target=node18 --format=esm --outfile=dist/server.mjs --banner:js=\"import { createRequire as __createRequire } from 'node:module'; const require = __createRequire(import.meta.url);\"",

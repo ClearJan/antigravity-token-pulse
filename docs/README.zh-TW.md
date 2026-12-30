@@ -130,7 +130,16 @@ powershell -ExecutionPolicy Bypass -File .\scripts\install-win.ps1
    - **GitHub CLI (`gh`)（推薦，免寫入 Token）**：若本機已執行 `gh auth login`，直接切換為 `gh-cli` 模式，憑證由系統鑰匙圈讀取，磁碟不留明文 Token。
    - **Fine-grained PAT**：在 GitHub 建立僅授權該私有儲存庫 `Contents: Read and write` 的 Fine-grained Token，貼入兩台裝置後點擊 **儲存並立即同步**。
 
-> **Windows WSL2 使用者**：若在 WSL2 內使用 Codex，可在 **設定 → 附加掃描目錄** 加入 `\\wsl$\<發行版>\home\<使用者>\.codex\sessions`。
+> **Windows WSL2 使用者**：若在 WSL2 內使用 Codex，或透過多個 `CODEX_HOME` 隔離多組帳號，可在 **設定 → 附加掃描目錄** 加入對應路徑（例如 `\\wsl$\<發行版>\home\<使用者>\.codex\sessions`）。
+
+---
+
+## 本機掃描路徑
+
+| 工具 | 本機掃描目錄 |
+| --- | --- |
+| **Antigravity** | **macOS**：`~/.gemini/antigravity/brain/*/transcript.jsonl`<br>**Windows**：`%USERPROFILE%\.gemini\antigravity\brain\*\transcript.jsonl` |
+| **Codex** | **macOS**：`~/.codex/sessions` 與 `~/.codex/archived_sessions`（`.jsonl` / `.jsonl.zst`）<br>**Windows**：`%USERPROFILE%\.codex\sessions` 與 `archived_sessions`（`.jsonl` / `.jsonl.zst`） |
 
 ---
 
